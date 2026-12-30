@@ -2,20 +2,20 @@
 
 # Kavindi Dilhara
 
-Software Engineering Undergraduate · Cloud-Native & DevSecOps · QA
+Software Engineering Undergraduate · Cloud-Native & DevSecOps · QA & Test Automation
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+from+first+principles;Shipping+secure+CI%2FCD+pipelines;Breaking+things+locally+to+fix+them+cleanly)](https://git.io/typing-svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://linkedin.com/in/kavindidilhara)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2&color=0A66C2)](https://linkedin.com/in/kavindidilhara)
 
 </div>
 
 ---
 
 ### About Me
-I'm an undergraduate at **The Open University of Sri Lanka** focused on **Software Engineering, Cloud-Native Systems, DevSecOps, and Quality Assurance**.
+I'm an undergraduate at **The Open University of Sri Lanka** focused on **Software Engineering, Cloud-Native Systems, DevSecOps, Quality Assurance, and Test Automation**.
 
-I like understanding how things work *under the hood*—whether that's structuring layered Vanilla JavaScript architecture from scratch or wrestling with CI/CD pipelines and containerized microservices until they actually deploy cleanly.
+I like understanding how things work *under the hood*, whether that's structuring layered Vanilla JavaScript architecture from scratch, automating end-to-end checks, or wrestling with CI/CD pipelines and containerized microservices until they actually deploy cleanly.
 
 ![Developer cat GIF](./assets/dev-cat.gif)
 
@@ -32,7 +32,7 @@ I like understanding how things work *under the hood*—whether that's structuri
 
 - Engineered the `notification-service` microservice using **Java 21** & **Spring Boot** (port `8085`) with DTOs, pagination, and SQS/idempotent consumer patterns.
 - Automated the **DevSecOps CI/CD pipeline** with **GitHub Actions**, an **EC2 self-hosted runner**, **SonarQube Cloud**, **Aqua Trivy**, **Amazon ECR**, and **ECS Fargate**.
-- *Note: Repository is kept private to protect cloud and database configurations—happy to walk through the architecture and pipeline.*
+- *Note: Repository is kept private to protect cloud and database configurations, happy to walk through the architecture and pipeline.*
 
 ---
 
@@ -55,7 +55,8 @@ I like understanding how things work *under the hood*—whether that's structuri
 ![Trivy](https://img.shields.io/badge/Aqua_Trivy-0F172A?style=flat-square&logo=aqua&logoColor=38BDF8)
 ![Flyway](https://img.shields.io/badge/Flyway-0F172A?style=flat-square&logo=flyway&logoColor=38BDF8)
 
-**Testing & Workflow**  
+**Test Automation & Workflow**  
+![Test Automation](https://img.shields.io/badge/Test_Automation-0F172A?style=flat-square&logo=checkmarx&logoColor=38BDF8)
 ![Playwright](https://img.shields.io/badge/Playwright-0F172A?style=flat-square&logo=playwright&logoColor=38BDF8)
 ![Postman](https://img.shields.io/badge/Postman-0F172A?style=flat-square&logo=postman&logoColor=38BDF8)
 ![Insomnia](https://img.shields.io/badge/Insomnia-0F172A?style=flat-square&logo=insomnia&logoColor=38BDF8)
